@@ -126,4 +126,4 @@ Submit a test form response to verify the email and the values written back to t
 
 ## License
 
-Released under the [MIT License](LICENSE). Copyright (c) 2026 Mariel Gianan.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Mariel.
